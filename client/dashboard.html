@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Token Authentication</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="dashboard-header">
+      <h1>DASHBOARD</h1>
+      <button id="logoutBtn" class="btn-logout">LOGOUT</button>
+    </div>
+
+    <div class="dashboard-content">
+      <div class="welcome-box">
+        <div class="label">WELCOME</div>
+        <div class="username-display" id="usernameDisplay">—</div>
+      </div>
+
+      <div class="timer-box">
+        <div class="label">SESSION EXPIRES IN</div>
+        <div class="timer-display" id="timerDisplay">—</div>
+        <div class="timer-subtext">AUTOMATIC LOGOUT ON EXPIRATION</div>
+      </div>
+
+      <div class="info-box">
+        <div class="label">SESSION INFO</div>
+        <div class="info-row">
+          <span class="info-label">STATUS:</span>
+          <span class="info-value" id="statusDisplay">ACTIVE</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">EXPIRES AT:</span>
+          <span class="info-value" id="expiresAtDisplay">—</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
+
